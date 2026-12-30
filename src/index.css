@@ -1,0 +1,75 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+
+  --color-leaf: #1E5631;
+  --color-leaf-hover: #164225;
+  --color-leaf-dark: #2E7D47;
+  --color-turmeric: #C88A16;
+  --color-turmeric-text: #8F6008;
+  --color-turmeric-dark: #E8AF38;
+  --color-cream: #FAF6EE;
+  --color-cream-soft: #F2ECE0;
+  --color-cream-line: #E2D9C5;
+  --color-charcoal: #121613;
+  --color-charcoal-card: #1A201B;
+  --color-charcoal-line: #2C352D;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  /* Smooth global light/dark transition */
+  body, header, footer, main, section, article, aside, nav, input, textarea, select, button, a {
+    transition-property: background-color, border-color, color, fill, stroke, opacity, transform, box-shadow;
+    transition-duration: 200ms;
+    transition-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  :focus-visible {
+    outline: 2px solid #C88A16;
+    outline-offset: 2px;
+  }
+
+  .dark :focus-visible {
+    outline-color: #E8AF38;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *, *::before, *::after {
+      transition-duration: 0.01ms !important;
+      animation-duration: 0.01ms !important;
+    }
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle banana-leaf botanical pattern for hero / placeholder cards */
+.leaf-grid-pattern {
+  background-image: radial-gradient(rgba(30, 86, 49, 0.09) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+.dark .leaf-grid-pattern {
+  background-image: radial-gradient(rgba(232, 175, 56, 0.1) 1px, transparent 1px);
+  background-size: 20px 20px;
+}

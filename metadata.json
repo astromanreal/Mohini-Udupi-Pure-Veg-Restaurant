@@ -1,0 +1,6 @@
+{
+  "name": "Mohini Udupi Pure Veg Restaurant",
+  "description": "Authentic pure vegetarian Udupi restaurant at Pirni, Nagve, Verna, Goa serving fresh dosas, idlis, South Indian thalis, North Indian veg mains, snacks, and filter coffee daily from 6:30 AM to 10:30 PM.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

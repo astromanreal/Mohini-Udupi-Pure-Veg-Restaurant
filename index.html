@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mohini Udupi Pure Veg Restaurant | Verna, Goa</title>
+    <meta
+      name="description"
+      content="Visit Mohini Udupi Pure Veg Restaurant in Pirni, Nagve, Verna, Goa for crisp dosas, soft idlis, South Indian thalis, North Indian veg mains, and filter coffee. Open daily 6:30 AM–10:30 PM."
+    />
+    <meta name="keywords" content="Mohini Udupi, Pure Veg Restaurant Verna Goa, Udupi breakfast Goa, Masala Dosa Verna, South Indian Thali Nagve, Pirni Goa vegetarian food" />
+    <meta name="theme-color" content="#1E5631" />
+
+    <!-- OpenGraph -->
+    <meta property="og:type" content="restaurant" />
+    <meta property="og:site_name" content="Mohini Udupi Pure Veg Restaurant" />
+    <meta property="og:title" content="Mohini Udupi Pure Veg Restaurant | Verna, Goa" />
+    <meta
+      property="og:description"
+      content="Authentic pure vegetarian Udupi breakfast, South Indian thalis, North Indian veg mains, chats, and filter coffee in Pirni, Nagve, Verna, Goa."
+    />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Mohini Udupi Pure Veg Restaurant | Verna, Goa" />
+    <meta
+      name="twitter:description"
+      content="Authentic pure vegetarian Udupi food in Pirni, Nagve, Verna, Goa. Open daily 6:30 AM to 10:30 PM. Call +91 96236 89540."
+    />
+
+    <!-- Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Structured Data (Schema.org Restaurant) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Restaurant",
+        "name": "Mohini Udupi Pure Veg Restaurant",
+        "servesCuisine": ["South Indian", "Udupi", "North Indian", "Vegetarian"],
+        "priceRange": "₹",
+        "telephone": "+919623689540",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Pirni, Nagve",
+          "addressLocality": "Verna",
+          "addressRegion": "Goa",
+          "postalCode": "403722",
+          "addressCountry": "IN"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 15.3585432,
+          "longitude": 73.9270934
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
+            "opens": "06:30",
+            "closes": "22:30"
+          }
+        ],
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "3.6",
+          "reviewCount": "15",
+          "bestRating": "5",
+          "worstRating": "1"
+        },
+        "hasMenu": "#menu"
+      }
+    </script>
+
+    <!-- Prevent theme flash before React mounts -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('mohini-udupi-theme');
+          if (saved === 'dark') {
+            document.documentElement.classList.add('dark');
+          } else if (saved === 'light') {
+            document.documentElement.classList.remove('dark');
+          } else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-[#FAF6EE] text-[#1D231E] dark:bg-[#121613] dark:text-[#F4EFE6] antialiased selection:bg-[#1E5631] selection:text-[#FAF6EE] dark:selection:bg-[#E8AF38] dark:selection:text-[#121613]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
